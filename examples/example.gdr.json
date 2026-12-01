@@ -1,0 +1,13 @@
+{
+	"framerate": 240,
+	"inputs": [
+		{ "frame": 240,  "btn": 1, "2p": false, "down": true  },
+		{ "frame": 246,  "btn": 1, "2p": false, "down": false },
+		{ "frame": 360,  "btn": 1, "2p": false, "down": true  },
+		{ "frame": 366,  "btn": 1, "2p": false, "down": false },
+		{ "frame": 600,  "btn": 1, "2p": false, "down": true  },
+		{ "frame": 840,  "btn": 1, "2p": false, "down": false },
+		{ "frame": 1200, "btn": 1, "2p": true,  "down": true  },
+		{ "frame": 1320, "btn": 1, "2p": true,  "down": false }
+	]
+}

@@ -1,0 +1,31 @@
+# Example macro for Macro Visualizer (plain-text format)
+#
+# fps = how many ticks per second the frame numbers refer to (most bots: 240)
+# each input line:  frame, action [, player [, button]]
+#   action: 1 / 0   or   down / up   (press / release)
+#   player: 1 or 2  (optional, default 1)
+#   button: 1 = jump, 2 = left, 3 = right (optional, default 1; platformer only)
+
+fps 240
+
+# quick taps
+240, 1
+246, 0
+360, 1
+366, 0
+
+# a long hold (1 second)
+600, 1
+840, 0
+
+# fast triple-tap
+1000, down
+1004, up
+1024, down
+1028, up
+1048, down
+1052, up
+
+# player 2 hold (shows up as a second lane)
+1200, 1, 2
+1320, 0, 2
