@@ -1,0 +1,115 @@
+{
+	"geode": "5.9.0",
+	"gd": {
+		"win": "*",
+		"android": "*",
+		"mac": "*",
+		"ios": "*"
+	},
+	"id": "makmukk.macro-visualizer",
+	"name": "Macro Visualizer",
+	"version": "v1.0.0",
+	"developer": "makmukk",
+	"description": "Import a macro and see a translucent bar showing when to press.",
+	"tags": ["gameplay", "utility"],
+	"settings": {
+		"show-bar": {
+			"type": "bool",
+			"name": "Show Bar",
+			"description": "Show the macro bar while playing (when a macro is loaded).",
+			"default": true
+		},
+		"layout-title": {
+			"type": "title",
+			"name": "Layout"
+		},
+		"bar-width": {
+			"type": "float",
+			"name": "Bar Width",
+			"description": "Width of the bar, as a percentage of the screen width.",
+			"default": 60,
+			"min": 20,
+			"max": 100
+		},
+		"bar-y": {
+			"type": "float",
+			"name": "Vertical Position",
+			"description": "Height of the bar's centre, as a percentage of the screen height (0 = bottom, 100 = top).",
+			"default": 12,
+			"min": 0,
+			"max": 100
+		},
+		"lane-height": {
+			"type": "float",
+			"name": "Lane Height",
+			"description": "Height of each lane in the bar (one lane per player/button used by the macro).",
+			"default": 14,
+			"min": 6,
+			"max": 40
+		},
+		"lookahead": {
+			"type": "float",
+			"name": "Look Ahead (s)",
+			"description": "How many seconds of upcoming inputs are shown to the right of the line.",
+			"default": 1.5,
+			"min": 0.3,
+			"max": 5
+		},
+		"lookbehind": {
+			"type": "float",
+			"name": "Look Behind (s)",
+			"description": "How many seconds of past inputs stay visible to the left of the line.",
+			"default": 0.3,
+			"min": 0,
+			"max": 2
+		},
+		"look-title": {
+			"type": "title",
+			"name": "Look"
+		},
+		"opacity": {
+			"type": "float",
+			"name": "Bar Opacity",
+			"description": "How opaque the bars are. Lower = more see-through.",
+			"default": 0.5,
+			"min": 0.1,
+			"max": 1
+		},
+		"p1-color": {
+			"type": "rgb",
+			"name": "Player 1 Color",
+			"default": "#38BDF8"
+		},
+		"p2-color": {
+			"type": "rgb",
+			"name": "Player 2 Color",
+			"default": "#F472B6"
+		},
+		"timing-title": {
+			"type": "title",
+			"name": "Timing & Loading"
+		},
+		"time-offset": {
+			"type": "float",
+			"name": "Timing Offset (ms)",
+			"description": "Shift the macro later (positive) or earlier (negative) if the bars feel out of sync.",
+			"default": 0,
+			"min": -500,
+			"max": 500
+		},
+		"default-fps": {
+			"type": "int",
+			"name": "Default FPS",
+			"description": "Ticks per second assumed for macros that don't specify one (most bots use 240).",
+			"default": 240,
+			"min": 1,
+			"max": 1000
+		},
+		"auto-load-last": {
+			"type": "bool",
+			"name": "Reload Last Macro",
+			"description": "Automatically load the last imported macro the next time you start a level.",
+			"default": true
+		}
+	}
+}
